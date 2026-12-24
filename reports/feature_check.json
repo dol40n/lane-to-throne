@@ -1,0 +1,197 @@
+{
+  "hero_variants": {
+    "all_time": {
+      "validation_gain": 0.004521449920223075,
+      "test": {
+        "delta": -0.0007092463324498421,
+        "ci_95": [
+          -0.004193279908017947,
+          0.002331546085773514
+        ],
+        "clusters": 634,
+        "replicates": 2000
+      }
+    },
+    "one_hot": {
+      "validation_gain": 0.02575788219960018,
+      "test": {
+        "delta": -0.004757083131135875,
+        "ci_95": [
+          -0.01817833059673108,
+          0.008528289771199182
+        ],
+        "clusters": 634,
+        "replicates": 2000
+      }
+    },
+    "recent_pro": {
+      "validation_gain": 0.017762196903301164,
+      "test": {
+        "delta": 0.013401022807868923,
+        "ci_95": [
+          0.00691389795785678,
+          0.019457522995389404
+        ],
+        "clusters": 634,
+        "replicates": 2000
+      }
+    },
+    "recent_pro_pub": {
+      "validation_gain": 0.026283736713184624,
+      "test": {
+        "delta": 0.02388107058867428,
+        "ci_95": [
+          0.014814256587383053,
+          0.033573349025454564
+        ],
+        "clusters": 634,
+        "replicates": 2000
+      }
+    }
+  },
+  "one_hot_C": 0.01,
+  "base_validation_auc": 0.8042113305916987,
+  "validation_gain": {
+    "team_comeback": 0.00020674621901606294,
+    "team_throw": -9.887862648605417e-05,
+    "kills": -0.00013483449066276076,
+    "towers": 8.988966044187752e-05,
+    "last_hits": 0.0007550731477112826,
+    "first_blood": -0.00048540416638587214,
+    "wards": 0.000179779320883533
+  },
+  "overall_comeback_rate": 0.34050933786078097,
+  "comeback_rate_vs_elo_corr": 0.48256164468119117,
+  "teams_in_comeback_table": 111,
+  "comeback_teams": [
+    {
+      "team": "TEAM VISION",
+      "behind": 70,
+      "comebacks": 38,
+      "ahead": 107,
+      "throws": 28,
+      "comeback_rate": 0.5428571428571428,
+      "throw_rate": 0.2616822429906542,
+      "rating": 1898.0589179028195
+    },
+    {
+      "team": "Silent killer",
+      "behind": 29,
+      "comebacks": 15,
+      "ahead": 40,
+      "throws": 19,
+      "comeback_rate": 0.5172413793103449,
+      "throw_rate": 0.475,
+      "rating": 1584.8685148632753
+    },
+    {
+      "team": "Yellow Submarine",
+      "behind": 101,
+      "comebacks": 52,
+      "ahead": 136,
+      "throws": 41,
+      "comeback_rate": 0.5148514851485149,
+      "throw_rate": 0.3014705882352941,
+      "rating": 1667.9013049868483
+    },
+    {
+      "team": "CrimsonSky",
+      "behind": 170,
+      "comebacks": 87,
+      "ahead": 185,
+      "throws": 80,
+      "comeback_rate": 0.5117647058823529,
+      "throw_rate": 0.43243243243243246,
+      "rating": 1558.7055894563132
+    },
+    {
+      "team": "Night Vision",
+      "behind": 88,
+      "comebacks": 45,
+      "ahead": 87,
+      "throws": 42,
+      "comeback_rate": 0.5113636363636364,
+      "throw_rate": 0.4827586206896552,
+      "rating": 1462.9910421785746
+    },
+    {
+      "team": "FLYING FORTUNE",
+      "behind": 79,
+      "comebacks": 40,
+      "ahead": 78,
+      "throws": 34,
+      "comeback_rate": 0.5063291139240507,
+      "throw_rate": 0.4358974358974359,
+      "rating": 1445.339049998693
+    },
+    {
+      "team": "HELLBEAR HEROES",
+      "behind": 43,
+      "comebacks": 21,
+      "ahead": 66,
+      "throws": 28,
+      "comeback_rate": 0.4883720930232558,
+      "throw_rate": 0.42424242424242425,
+      "rating": 1558.5490512779093
+    },
+    {
+      "team": "Aurora Gaming",
+      "behind": 135,
+      "comebacks": 64,
+      "ahead": 202,
+      "throws": 56,
+      "comeback_rate": 0.4740740740740741,
+      "throw_rate": 0.27722772277227725,
+      "rating": 1645.0574529129208
+    },
+    {
+      "team": "Team Yandex",
+      "behind": 104,
+      "comebacks": 49,
+      "ahead": 151,
+      "throws": 34,
+      "comeback_rate": 0.47115384615384615,
+      "throw_rate": 0.2251655629139073,
+      "rating": 2011.3210798172342
+    },
+    {
+      "team": "Tundra Esports",
+      "behind": 63,
+      "comebacks": 29,
+      "ahead": 68,
+      "throws": 20,
+      "comeback_rate": 0.4603174603174603,
+      "throw_rate": 0.29411764705882354,
+      "rating": 1698.0566367907059
+    }
+  ],
+  "other_ideas": {
+    "5": {
+      "momentum_best_single": 0.0002606800152813449,
+      "momentum_all": -0.0011910380008538501,
+      "hero_gold_best_single": 0.0017753207937257764,
+      "hero_gold_all": -0.00146520146520146,
+      "comeback_centroid": 3.1461381154729295e-05,
+      "comeback_knn": -1.79779320883533e-05,
+      "comeback_direction_cosine": 0.9555418110583204,
+      "recency_validation": 0.01153284343468397,
+      "recency_half_life_days": 14,
+      "recency_walk_forward_mean": 0.002370969284718874,
+      "recency_walk_forward_months_better": 6
+    },
+    "10": {
+      "momentum_best_single": 0.000359558641767177,
+      "momentum_all": -0.00038652553989970695,
+      "hero_gold_best_single": 0.0009303579855726163,
+      "hero_gold_all": -0.0012944111103618816,
+      "comeback_centroid": -4.4944830219773024e-06,
+      "comeback_knn": -0.000732600732600841,
+      "lane_gold_all": 0.0013573338726714512,
+      "comeback_direction_cosine": 0.9328622970606283,
+      "recency_validation": 0.008526034292905438,
+      "recency_half_life_days": 21,
+      "recency_walk_forward_mean": -0.0006808761606591635,
+      "recency_walk_forward_months_better": 5
+    }
+  }
+}
